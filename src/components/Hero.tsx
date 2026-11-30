@@ -10,11 +10,11 @@ export default function Hero() {
   return (
     <div id="about" className="space-y-10 pt-2">
       {/* About Profile Card — Exact Swiss Editorial Style */}
-      <section className="flex flex-col md:flex-row items-center bg-gradient-to-br from-white to-navy-lightest p-8 rounded-xl shadow-md border border-gray-100">
-        <div className="md:w-1/4 text-center md:text-left mb-6 md:mb-0 flex-shrink-0">
+      <section className="flex flex-col md:flex-row items-center bg-gradient-to-br from-white to-navy-lightest p-6 sm:p-8 rounded-xl shadow-md border border-gray-100">
+        <div className="md:w-auto text-center md:text-left mb-6 md:mb-0 flex-shrink-0">
           <div className="relative inline-block">
             <img
-              className="w-40 h-40 sm:w-44 sm:h-44 rounded-full mx-auto md:mx-0 object-cover object-top border-2 border-navy shadow-lg"
+              className="w-36 h-36 sm:w-44 sm:h-44 rounded-full mx-auto md:mx-0 object-cover object-top border-2 border-navy shadow-lg"
               src="/bemnet.jpg"
               alt={personal.fullName}
               onError={(e) => {
@@ -26,9 +26,16 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="md:w-3/4 md:pl-8 text-left">
-          <h1 className="font-serif font-medium text-3xl sm:text-4xl lg:text-[48px] xl:text-[52px] text-gray-900 leading-[1.12] tracking-[-0.02em]">
-            {personal.fullName}
+        <div className="w-full flex-1 min-w-0 md:pl-7 text-left">
+          <h1 className="font-serif font-medium text-[27px] sm:text-4xl lg:text-[38px] xl:text-[40px] text-gray-900 leading-[1.15] tracking-[-0.02em]">
+            {personal.fullName.startsWith("Dr. Bemnet ") ? (
+              <>
+                Dr. Bemnet <br className="sm:hidden" />
+                {personal.fullName.slice("Dr. Bemnet ".length)}
+              </>
+            ) : (
+              personal.fullName
+            )}
           </h1>
           {/* Professional Designation */}
           <p className="font-sans font-semibold text-lg sm:text-xl lg:text-[23px] text-navy mt-2 leading-snug">
