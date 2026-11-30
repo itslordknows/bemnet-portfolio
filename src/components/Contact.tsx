@@ -32,7 +32,7 @@ export default function Contact() {
       id="contact"
       className="mt-12 bg-white p-8 sm:p-10 rounded-xl shadow-md border border-gray-100 fade-in-section"
     >
-      <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2 text-center">
+      <h2 className="font-serif font-medium text-2xl sm:text-3xl text-gray-900 tracking-[-0.015em] mb-2 text-center">
         Get in touch
       </h2>
       <p className="text-center text-gray-600 mb-8 max-w-lg mx-auto">

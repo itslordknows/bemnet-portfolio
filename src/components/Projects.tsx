@@ -28,7 +28,7 @@ export default function Projects() {
     <section id="projects" className="mt-12 fade-in-section">
       <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-6">
         <div>
-          <h2 className="text-2xl font-bold text-gray-900 font-serif">
+          <h2 className="font-serif font-medium text-2xl sm:text-3xl text-gray-900 tracking-[-0.015em]">
             Research & Engineering Projects
           </h2>
           <p className="text-sm text-gray-600 mt-1">
