@@ -1,13 +1,21 @@
 # Project Status: Dr. Bemnet Wondimagegnehu Mersha Academic Portfolio
 
-**Date of Confirmation**: November 24, 2026  
-**Latest Production Commit**: `227b634`  
+**Date of Confirmation**: November 30, 2026  
+**Latest Release**: `0.2.1`  
 **Repository**: [https://github.com/itslordknows/bemnet-portfolio](https://github.com/itslordknows/bemnet-portfolio)  
 **Production Branch**: `main`
 
 ---
 
 ## 1. Completed Milestones
+
+- [x] **Production Release `0.2.1` — Profile Refinements & Professional Identity**:
+  - Updated professional title to **"Control Engineer & AI Researcher"** and subtitle to **"Multisensory Fusion · Trustworthy AI · Aerospace Systems"** across Hero, Footer, `portfolioData.ts`, and SEO/JSON-LD metadata.
+  - Corrected Quantic location to **New York, United States**.
+  - Updated AoA sensor fusion project Challenge paragraph.
+  - Implemented **`Selected | All`** publication filter (6 provisionally featured papers).
+  - Updated public contact email to `bemgett@gmail.com` and location to `Beijing, China`.
+  - Prepared typed `personal.cv` slot for future bilingual CV PDFs (no broken links rendered).
 
 - [x] **Production Release — Academic Content Revisions (`227b634`)**:
   - Successfully merged `feature/academic-content-revisions` into `main` with preserved history and zero merge conflicts.
@@ -54,15 +62,9 @@
 
 ---
 
-## 3. Outstanding Work & Future Priorities
+## 3. Deferred Follow-Up Items (Post-0.2.1)
 
-1. **Academic Content & Publication Review**:
-   - Review bibliography and preprints in `src/data/portfolioData.ts` to ensure all latest 2025–2026 publications are listed with DOIs and direct PDF links.
-2. **Homepage Presentation & Bio Tuning**:
-   - Confirm with Dr. Bemnet that the first-person biographical statement and research thrust descriptions align with upcoming academic tenure/postdoctoral milestones.
-3. **Comprehensive Responsive Review**:
-   - Test layout fidelity on various mobile device viewports (375px, 390px, 414px) and tablet orientations (768px, 820px) to verify navigation bar collapse and section spacing.
-4. **SEO & Academic Metadata Optimization**:
-   - Verify Google Scholar crawler metadata tags, OpenGraph preview cards, and Schema.org `Person` JSON-LD structured data.
-5. **Vercel Project Clean-up**:
-   - Investigate and archive or consolidate the duplicate `bemnet-portfolio` Vercel project to maintain a single deployment pipeline.
+1. **Selected Publications Confirmation:** Confirm with Dr. Bemnet whether `Selected` should keep all 6 provisionally featured papers or narrow to 4.
+2. **Permanent Name-Based Email:** Confirm if/when to transition `bemgett@gmail.com` to a permanent name-based professional email.
+3. **English & Chinese CV PDFs:** Add approved English and Chinese CV PDFs to `public/cv/` and wire `personal.cv`.
+4. **Vercel Project Clean-up:** Consolidate or archive the duplicate `bemnet-portfolio` Vercel project.

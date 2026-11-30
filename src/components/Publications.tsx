@@ -5,15 +5,17 @@ import { PORTFOLIO_DATA } from "@/data/portfolioData";
 import { ArrowUpRight } from "lucide-react";
 
 export default function Publications() {
-  const { publications, personal } = PORTFOLIO_DATA;
-  const [selectedFilter, setSelectedFilter] = useState<string>("all");
+  const { publications, selectedPublicationIds, personal } = PORTFOLIO_DATA;
+  const selectedSet = new Set(selectedPublicationIds);
+  const selectedCount = publications.filter((p) => selectedSet.has(p.id)).length;
+  const [selectedFilter, setSelectedFilter] = useState<"selected" | "all">(
+    selectedCount > 0 ? "selected" : "all"
+  );
 
   const filteredPubs =
-    selectedFilter === "all"
-      ? publications
-      : selectedFilter === "highlight"
-      ? publications.filter((p) => p.highlight)
-      : publications.filter((p) => p.type === selectedFilter);
+    selectedFilter === "selected" && selectedCount > 0
+      ? publications.filter((p) => selectedSet.has(p.id))
+      : publications;
 
   return (
     <section id="publications" className="mt-12 fade-in-section">
@@ -27,37 +29,35 @@ export default function Publications() {
           </p>
         </div>
 
-        {/* Filter Pills */}
-        <div className="flex items-center gap-1.5 self-start sm:self-auto bg-white p-1 rounded-lg border border-gray-200 text-xs font-medium">
+        {/* Filter Pills: Selected | All */}
+        <div
+          role="group"
+          aria-label="Publication filter"
+          className="flex items-center gap-1.5 self-start sm:self-auto bg-white p-1 rounded-lg border border-gray-200 text-xs font-medium"
+        >
           <button
+            type="button"
+            aria-pressed={selectedFilter === "selected"}
+            onClick={() => setSelectedFilter("selected")}
+            className={`px-3 py-1 rounded transition-colors ${
+              selectedFilter === "selected"
+                ? "bg-navy text-white font-semibold"
+                : "text-gray-600 hover:text-navy"
+            }`}
+          >
+            Selected ({selectedCount})
+          </button>
+          <button
+            type="button"
+            aria-pressed={selectedFilter === "all"}
             onClick={() => setSelectedFilter("all")}
-            className={`px-2.5 py-1 rounded transition-colors ${
+            className={`px-3 py-1 rounded transition-colors ${
               selectedFilter === "all"
                 ? "bg-navy text-white font-semibold"
                 : "text-gray-600 hover:text-navy"
             }`}
           >
             All ({publications.length})
-          </button>
-          <button
-            onClick={() => setSelectedFilter("highlight")}
-            className={`px-2.5 py-1 rounded transition-colors ${
-              selectedFilter === "highlight"
-                ? "bg-navy text-white font-semibold"
-                : "text-gray-600 hover:text-navy"
-            }`}
-          >
-            Selected
-          </button>
-          <button
-            onClick={() => setSelectedFilter("journal")}
-            className={`px-2.5 py-1 rounded transition-colors ${
-              selectedFilter === "journal"
-                ? "bg-navy text-white font-semibold"
-                : "text-gray-600 hover:text-navy"
-            }`}
-          >
-            Journals
           </button>
         </div>
       </div>

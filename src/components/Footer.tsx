@@ -19,12 +19,19 @@ export default function Footer() {
         </p>
 
         <p className="text-xs text-gray-500 max-w-xl mx-auto leading-relaxed">
-          Multisensory Fusion Researcher · School of Automation · Beijing Institute of Technology (BIT)
+          {personal.title} · {personal.affiliation}
           <br />
-          Engineering Trustworthy Intelligence · Physics-Informed ML · Sensor Fault Accommodation
+          {personal.subtitle}
         </p>
 
         <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 text-xs pt-1">
+          <a
+            href={`mailto:${personal.links.email}`}
+            className="hover:text-navy hover:underline transition-colors"
+          >
+            {personal.links.email}
+          </a>
+          <span className="text-gray-300">|</span>
           <a
             href={personal.links.scholar}
             target="_blank"

@@ -16,7 +16,7 @@ export default function Contact() {
   });
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText("bemnet.mersha@bit.edu.cn");
+    navigator.clipboard.writeText(personal.links.email);
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   };
@@ -48,10 +48,10 @@ export default function Contact() {
           </div>
           <h3 className="font-semibold text-gray-900 text-lg mb-1">Email</h3>
           <a
-            href="mailto:bemnet.mersha@bit.edu.cn"
+            href={`mailto:${personal.links.email}`}
             className="text-navy hover:underline font-medium text-sm sm:text-base break-all"
           >
-            bemnet.mersha@bit.edu.cn
+            {personal.links.email}
           </a>
           <button
             onClick={handleCopyEmail}
@@ -76,15 +76,9 @@ export default function Contact() {
           <div className="w-12 h-12 rounded-full bg-navy-lightest flex items-center justify-center mb-3">
             <MapPin className="w-6 h-6 text-navy" />
           </div>
-          <h3 className="font-semibold text-gray-900 text-lg mb-1">Address</h3>
+          <h3 className="font-semibold text-gray-900 text-lg mb-1">Location</h3>
           <p className="text-gray-600 text-sm leading-relaxed">
-            School of Automation
-            <br />
-            Beijing Institute of Technology (BIT)
-            <br />
-            No. 5 Zhongguancun South Street, Haidian District
-            <br />
-            Beijing 100081, China
+            {personal.location}
           </p>
         </div>
       </div>
@@ -104,10 +98,10 @@ export default function Contact() {
             <p className="text-sm text-gray-600 mb-4">
               Your message draft has been prepared. You can also reach me directly at{" "}
               <a
-                href="mailto:bemnet.mersha@bit.edu.cn"
+                href={`mailto:${personal.links.email}`}
                 className="text-navy font-semibold underline"
               >
-                bemnet.mersha@bit.edu.cn
+                {personal.links.email}
               </a>
               .
             </p>
