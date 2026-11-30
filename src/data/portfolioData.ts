@@ -25,6 +25,15 @@ export interface ResearchProject {
   relevantPaperDoi?: string;
 }
 
+export interface AppointmentContribution {
+  id: string;
+  title: string;
+  description: string;
+  role?: string;
+  icon: "aircraft" | "brain";
+  projectId: string;
+}
+
 export interface AppointmentItem {
   id: string;
   title: string;
@@ -32,7 +41,7 @@ export interface AppointmentItem {
   location: string;
   period: string;
   description: string;
-  projectHighlights?: string[];
+  contributions?: AppointmentContribution[];
 }
 
 export interface EducationItem {
@@ -92,9 +101,22 @@ export const PORTFOLIO_DATA = {
       period: "2024 – 2026",
       description:
         "I led research on multisensory fusion. The primary objective was to combine multimodal data, physics-based models, and reasoning frameworks.",
-      projectHighlights: [
-        "Project 1: Hybrid AI and physics-based fault diagnosis for aircraft health monitoring (project lead)",
-        "Project 2: Multimodal classroom behavior evaluation using large language model (LLM) agents",
+      contributions: [
+        {
+          id: "aircraft-health-monitoring",
+          title: "Aircraft Health Monitoring",
+          description: "Hybrid AI and physics-based fault diagnosis for aircraft systems.",
+          role: "Project Lead",
+          icon: "aircraft",
+          projectId: "hybrid-sensor-fusion",
+        },
+        {
+          id: "intelligent-classroom-evaluation",
+          title: "Intelligent Classroom Evaluation",
+          description: "Multimodal classroom behaviour analysis using LLM agents.",
+          icon: "brain",
+          projectId: "classroom-rag-agent",
+        },
       ],
     },
     {

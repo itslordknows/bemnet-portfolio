@@ -1,6 +1,21 @@
 import type { Metadata } from "next";
+import { Newsreader, Manrope } from "next/font/google";
 import "./globals.css";
 import React from "react";
+
+const newsreader = Newsreader({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-newsreader",
+  display: "swap",
+});
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-manrope",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "Dr. Bemnet Wondimagegnehu Mersha | Control Engineer & AI Researcher",
@@ -104,21 +119,15 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className={`scroll-smooth ${newsreader.variable} ${manrope.variable}`}>
       <head>
         <meta name="theme-color" content="#00455e" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap"
-          rel="stylesheet"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="bg-gray-50 text-gray-800 antialiased selection:bg-[#00455e]/20 selection:text-[#00455e]">
+      <body className="font-sans bg-gray-50 text-gray-800 antialiased selection:bg-[#00455e]/20 selection:text-[#00455e]">
         {children}
       </body>
     </html>

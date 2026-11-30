@@ -44,7 +44,8 @@ export default function Projects() {
           return (
             <article
               key={project.id}
-              className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-all duration-300 border border-gray-100 p-6 sm:p-7"
+              id={`project-${project.id}`}
+              className="scroll-mt-24 bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-all duration-300 border border-gray-100 p-6 sm:p-7"
             >
               <div className="flex items-start gap-4">
                 <div className="hidden sm:flex p-3 rounded-lg bg-navy-lightest flex-shrink-0 mt-1">

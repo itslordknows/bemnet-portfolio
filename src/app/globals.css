@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -25,12 +23,17 @@ body {
   padding: 0;
   background-color: #f9fafb;
   color: #1f2937;
-  font-family: 'Source Sans 3', 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
   line-height: 1.65;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-newsreader), Georgia, serif;
   color: #111827;
   letter-spacing: -0.015em;
 }
@@ -39,18 +42,23 @@ h1, h2, h3, h4, h5, h6 {
 .text-navy {
   color: #00455e;
 }
+
 .bg-navy {
   background-color: #00455e;
 }
+
 .border-navy {
   border-color: #00455e;
 }
+
 .hover\:text-navy-light:hover {
   color: #005a7a;
 }
+
 .hover\:bg-navy-light:hover {
   background-color: #005a7a;
 }
+
 .bg-navy-lightest {
   background-color: #e6f0f3;
 }
@@ -76,10 +84,10 @@ h1, h2, h3, h4, h5, h6 {
   html {
     scroll-behavior: auto;
   }
+
   .fade-in-section {
     opacity: 1;
     transform: none;
     transition: none;
   }
 }
-

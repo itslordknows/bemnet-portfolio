@@ -27,15 +27,15 @@ export default function Hero() {
         </div>
 
         <div className="md:w-3/4 md:pl-8 text-left">
-          <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-1 tracking-tight font-serif">
+          <h1 className="font-serif font-medium text-3xl sm:text-4xl lg:text-[48px] xl:text-[52px] text-gray-900 leading-[1.12] tracking-[-0.02em]">
             {personal.fullName}
           </h1>
           {/* Professional Designation */}
-          <p className="text-base sm:text-lg font-semibold text-navy tracking-wide">
+          <p className="font-sans font-semibold text-lg sm:text-xl lg:text-[23px] text-navy mt-2 leading-snug">
             {personal.title}
           </p>
           {/* Supporting Subtitle */}
-          <p className="text-sm font-medium text-slate-600 mt-1 mb-4 tracking-wide">
+          <p className="font-sans font-normal text-sm sm:text-[15px] text-[#5A6B7C] mt-1.5 mb-5 tracking-wide">
             {personal.subtitle}
           </p>
 
