@@ -1,18 +1,18 @@
 import type { Metadata } from "next";
-import { Newsreader, Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import React from "react";
 
-const newsreader = Newsreader({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+const newsreader = localFont({
+  src: "../fonts/Newsreader-Latin.woff2",
+  weight: "400 600",
   variable: "--font-newsreader",
   display: "swap",
 });
 
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const manrope = localFont({
+  src: "../fonts/Manrope-Latin.woff2",
+  weight: "400 700",
   variable: "--font-manrope",
   display: "swap",
 });
