@@ -4,14 +4,14 @@
 **Target URL**: [https://bemnet-portfolio-website.vercel.app](https://bemnet-portfolio-website.vercel.app)  
 **Repository**: [https://github.com/itslordknows/bemnet-portfolio](https://github.com/itslordknows/bemnet-portfolio)  
 **Primary Branch**: `main`  
-**Latest Confirmed Commit**: `227b634`  
-**Last Updated**: November 24, 2026
+**Latest Release**: `0.2.1`  
+**Last Updated**: November 30, 2026
 
 ---
 
 ## 1. Executive Summary & Purpose
 
-This repository houses the personal academic portfolio website of **Dr. Bemnet Wondimagegnehu Mersha**, Multisensory Fusion Researcher, Control Engineer and AI Researcher with a PhD and postdoctoral experience from the School of Automation, Beijing Institute of Technology (BIT).
+This repository houses the personal academic portfolio website of **Dr. Bemnet Wondimagegnehu Mersha**, Control Engineer & AI Researcher (*Multisensory Fusion · Trustworthy AI · Aerospace Systems*) with a PhD and postdoctoral experience from the School of Automation, Beijing Institute of Technology (BIT).
 
 The primary goal is to provide a premier scholarly web presence conveying the brand concept **"Engineering Trustworthy Intelligence"**. The portfolio presents Dr. Bemnet's research in Physics-Informed ML, sensor fault diagnosis, multimodal fusion, and autonomous robotics to peer researchers, academic institutions, conference committees, and industrial collaborators.
 

@@ -61,8 +61,8 @@ export const PORTFOLIO_DATA = {
   personal: {
     fullName: "Dr. Bemnet Wondimagegnehu Mersha",
     shortName: "Dr. Bemnet W. Mersha",
-    title: "Multisensory Fusion Researcher",
-    subtitle: "Control Engineer and AI Researcher",
+    title: "Control Engineer & AI Researcher",
+    subtitle: "Multisensory Fusion · Trustworthy AI · Aerospace Systems",
     affiliation: "School of Automation, Beijing Institute of Technology (BIT)",
     location: "Beijing, China",
     credo: "Engineering Trustworthy Intelligence.",

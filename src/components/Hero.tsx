@@ -23,10 +23,6 @@ export default function Hero() {
                   "https://ui-avatars.com/api/?name=Bemnet+Mersha&background=00455e&color=fff&size=200";
               }}
             />
-            {/* Comment 2: Subtitle under photograph */}
-            <p className="text-xs text-gray-600 font-medium mt-2.5 text-center tracking-wide">
-              {personal.subtitle}
-            </p>
           </div>
         </div>
 
@@ -34,9 +30,13 @@ export default function Hero() {
           <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-1 tracking-tight font-serif">
             {personal.fullName}
           </h1>
-          {/* Comment 1: Professional Designation */}
-          <p className="text-base sm:text-lg font-semibold text-navy mb-4 tracking-wide">
+          {/* Professional Designation */}
+          <p className="text-base sm:text-lg font-semibold text-navy tracking-wide">
             {personal.title}
+          </p>
+          {/* Supporting Subtitle */}
+          <p className="text-sm font-medium text-slate-600 mt-1 mb-4 tracking-wide">
+            {personal.subtitle}
           </p>
 
           {/* Comment 3: Introduction */}

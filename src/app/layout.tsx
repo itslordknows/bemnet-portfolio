@@ -3,14 +3,16 @@ import "./globals.css";
 import React from "react";
 
 export const metadata: Metadata = {
-  title: "Dr. Bemnet Wondimagegnehu Mersha | Multisensory Fusion Researcher",
+  title: "Dr. Bemnet Wondimagegnehu Mersha | Control Engineer & AI Researcher",
   description:
-    "Official academic portfolio of Dr. Bemnet Wondimagegnehu Mersha, Multisensory Fusion Researcher, Control Engineer and AI Researcher. Specializing in multisensory fusion, industrial automation, fault diagnosis, and condition monitoring.",
+    "Official academic portfolio of Dr. Bemnet Wondimagegnehu Mersha, Control Engineer & AI Researcher. Multisensory Fusion · Trustworthy AI · Aerospace Systems.",
   keywords: [
     "Bemnet Wondimagegnehu Mersha",
     "Dr. Bemnet Mersha",
-    "Multisensory Fusion Researcher",
-    "Control Engineer and AI Researcher",
+    "Control Engineer & AI Researcher",
+    "Multisensory Fusion",
+    "Trustworthy AI",
+    "Aerospace Systems",
     "Beijing Institute of Technology",
     "Physics-Informed Machine Learning",
     "Sensor Fault Detection and Accommodation",
@@ -26,16 +28,16 @@ export const metadata: Metadata = {
     type: "profile",
     locale: "en_US",
     url: "https://orcid.org/0000-0002-1000-8984",
-    title: "Dr. Bemnet Wondimagegnehu Mersha — Multisensory Fusion Researcher",
+    title: "Dr. Bemnet Wondimagegnehu Mersha — Control Engineer & AI Researcher",
     description:
-      "Multisensory Fusion Researcher, Control Engineer and AI Researcher. Specializing in multisensory fusion, industrial automation, fault diagnosis, and condition monitoring.",
+      "Control Engineer & AI Researcher. Multisensory Fusion · Trustworthy AI · Aerospace Systems.",
     siteName: "Dr. Bemnet Wondimagegnehu Mersha Academic Portfolio",
   },
   twitter: {
     card: "summary",
-    title: "Dr. Bemnet Wondimagegnehu Mersha | Multisensory Fusion Researcher",
+    title: "Dr. Bemnet Wondimagegnehu Mersha | Control Engineer & AI Researcher",
     description:
-      "Control Engineer and AI Researcher specializing in multisensory fusion, industrial automation, and safety-critical aerospace diagnostics.",
+      "Control Engineer & AI Researcher specializing in multisensory fusion, trustworthy AI, and aerospace systems.",
   },
   robots: {
     index: true,
@@ -53,10 +55,10 @@ export default function RootLayout({
     "@type": "Person",
     name: "Dr. Bemnet Wondimagegnehu Mersha",
     alternateName: ["Bemnet W. Mersha", "Bemnet Mersha"],
-    jobTitle: "Multisensory Fusion Researcher",
+    jobTitle: "Control Engineer & AI Researcher",
     email: "bemgett@gmail.com",
     description:
-      "Control Engineer and AI Researcher specializing in multisensory fusion, industrial automation, fault diagnosis, and condition monitoring.",
+      "Control Engineer & AI Researcher. Multisensory Fusion · Trustworthy AI · Aerospace Systems.",
     worksFor: {
       "@type": "CollegeOrUniversity",
       name: "Beijing Institute of Technology",

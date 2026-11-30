@@ -6,6 +6,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
+## [0.2.1] - 2026-11-30
+
+### Changed
+- **Professional Identity & Metadata (`src/data/portfolioData.ts`, `Hero.tsx`, `Footer.tsx`, `layout.tsx`)**:
+  - Updated primary professional title to **"Control Engineer & AI Researcher"** and supporting subtitle to **"Multisensory Fusion · Trustworthy AI · Aerospace Systems"**.
+  - Updated SEO title/description, OpenGraph, Twitter, and Schema.org `Person` JSON-LD accordingly.
+- **Profile Refinements (`src/data/portfolioData.ts`, `Publications.tsx`, `Contact.tsx`)**:
+  - Corrected Quantic School of Business and Technology location to **New York, United States**.
+  - Updated Challenge description for *Hybrid Physics-Informed and Data-Driven Sensor Fusion for Fault Detection*.
+  - Added **`Selected | All`** publication filter defaulting to `Selected` (6 provisionally featured papers centralized in `selectedPublicationIds`).
+  - Updated public contact email to `bemgett@gmail.com` and location to `Beijing, China`, removing `bemnet.mersha@bit.edu.cn`.
+  - Prepared optional `personal.cv` structure for future approved English and Chinese CV PDFs without rendering broken links.
+
+---
+
 ## [0.2.0] - 2026-11-24
 
 ### Added

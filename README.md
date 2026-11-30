@@ -6,7 +6,7 @@
 [![Next.js](https://img.shields.io/badge/Next.js-15.5.29-black?logo=next.js)](https://nextjs.org/)
 [![License](https://img.shields.io/badge/License-Private-lightgrey.svg)](LICENSE)
 
-Personal academic and research portfolio website for **Dr. Bemnet Wondimagegnehu Mersha**, Multisensory Fusion Researcher, Control Engineer and AI Researcher at the School of Automation, Beijing Institute of Technology (BIT).
+Personal academic and research portfolio website for **Dr. Bemnet Wondimagegnehu Mersha**, Control Engineer & AI Researcher (*Multisensory Fusion · Trustworthy AI · Aerospace Systems*).
 
 - **Central Brand Concept**: *"Engineering Trustworthy Intelligence"*
 - **Primary Production URL**: [https://bemnet-portfolio-website.vercel.app](https://bemnet-portfolio-website.vercel.app)
