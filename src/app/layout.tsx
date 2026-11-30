@@ -54,6 +54,7 @@ export default function RootLayout({
     name: "Dr. Bemnet Wondimagegnehu Mersha",
     alternateName: ["Bemnet W. Mersha", "Bemnet Mersha"],
     jobTitle: "Multisensory Fusion Researcher",
+    email: "bemgett@gmail.com",
     description:
       "Control Engineer and AI Researcher specializing in multisensory fusion, industrial automation, fault diagnosis, and condition monitoring.",
     worksFor: {

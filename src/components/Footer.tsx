@@ -26,6 +26,13 @@ export default function Footer() {
 
         <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 text-xs pt-1">
           <a
+            href={`mailto:${personal.links.email}`}
+            className="hover:text-navy hover:underline transition-colors"
+          >
+            {personal.links.email}
+          </a>
+          <span className="text-gray-300">|</span>
+          <a
             href={personal.links.scholar}
             target="_blank"
             rel="noopener noreferrer"

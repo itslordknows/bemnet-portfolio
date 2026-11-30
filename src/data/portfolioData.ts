@@ -77,8 +77,10 @@ export const PORTFOLIO_DATA = {
       orcid: "https://orcid.org/0000-0002-1000-8984",
       linkedin: "https://www.linkedin.com/in/bemnet-mersha-501745155/",
       orcidId: "0000-0002-1000-8984",
-      email: "bemnet.mersha@bit.edu.cn",
+      email: "bemgett@gmail.com",
     },
+    // Optional bilingual CV PDFs; populate only when approved PDFs exist in public/cv/
+    cv: undefined as { enUrl?: string; zhUrl?: string } | undefined,
   },
 
   appointments: [
@@ -120,7 +122,7 @@ export const PORTFOLIO_DATA = {
       id: "emba",
       degree: "Executive Master of Business Administration (EMBA)",
       institution: "Quantic School of Business and Technology",
-      location: "Washington D.C., United States",
+      location: "New York, United States",
       period: "Online 2024 – 2026",
       description:
         "EMBA program in strategy, data and decisions, supply chain and operations, AI for business, entrepreneurship, and other courses.",
@@ -161,7 +163,7 @@ export const PORTFOLIO_DATA = {
       institution: "Beijing Institute of Technology",
       period: "Mar 2024 – Sep 2026",
       challenge:
-        "I address the critical vulnerability of Angle-of-Attack sensors in flight control, stall prevention, and fly-by-wire envelope limiters, where physical hardware redundancy can suffer common-mode failures such as icing, bird strikes, electrical failure or mechanical jams.",
+        "I address the critical vulnerability of angle-of-attack sensors in flight control, stall prevention, and fly-by-wire envelope limiters, where physical hardware redundancy is susceptible to common-mode failures such as icing, bird strikes, electrical failure, or mechanical jams. Additionally, data-driven methods may diverge from the underlying physics of flight dynamics.",
       methodology:
         "I proposed several methods that use both physics-based modeling and data-driven machine learning methods (Physics-Informed Transformers and Hybrid Kalman-LSTM networks). It fuses angle-of-attack, inertial, airspeed, altitude and attitude data to isolate faulty signals and reconstruct the sensor value in real time.",
       contributionAndImpact:
@@ -238,6 +240,15 @@ export const PORTFOLIO_DATA = {
         "I proposed an effective waste management and sanitation system to support sustainable urban development.",
     },
   ] as ResearchProject[],
+
+  selectedPublicationIds: [
+    "ast-2026",
+    "mssp-2026",
+    "measurement-2026",
+    "kbs-2025",
+    "asoc-uav-2023",
+    "eaai-2022",
+  ] as string[],
 
   publications: [
     {
